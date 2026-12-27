@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## Unreleased
+### Changed
+* Python >=3.12 required
 
 ## [3.4](https://pypi.org/project/lupyne/3.4/) - 2026-07-24
 ### Changed

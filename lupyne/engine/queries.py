@@ -224,7 +224,7 @@ class SpanQuery(Query):
     def __or__(self, other: spans.SpanQuery) -> SpanQuery:
         return SpanQuery(spans.SpanOrQuery, (self, other))
 
-    def near(*spans_, slop=0, inOrder=True):
+    def near(*spans_, slop=0, inOrder=True):  # type: ignore
         """Return lucene SpanNearQuery from SpanQueries."""
         return SpanQuery(spans.SpanNearQuery, spans_, slop, inOrder)
 

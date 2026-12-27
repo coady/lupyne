@@ -3,7 +3,7 @@ name = "lupyne"
 version = "3.4"
 description = "Pythonic search engine based on PyLucene."
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 license = "Apache-2.0"
 authors = [{name = "A. Coady"}]
 keywords = ["lucene", "pylucene"]
@@ -12,7 +12,6 @@ classifiers = [
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
@@ -38,14 +37,14 @@ graphql = ["uvicorn[standard]", "strawberry-graphql[asgi]>=0.221"]
 line-length = 100
 
 [tool.ruff.lint]
-ignore = ["B006", "DTZ00", "SIM115"]
+ignore = ["B006", "SIM115"]
 
 [tool.ruff.lint.per-file-ignores]
 "__init__.py" = ["F401"]
 "tests/*.py" = ["B018"]
 
 [tool.ty.rules]
-unresolved-import = "ignore"
+import-not-found = "ignore"
 
 [tool.pytest.ini_options]
 addopts = "-p no:faulthandler"
