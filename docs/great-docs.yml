@@ -1,4 +1,5 @@
-user_guide: docs
+parser: google
+members_on_same_page: true
 
 authors:
 - name: A. Coady
